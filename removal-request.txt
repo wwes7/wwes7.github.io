@@ -1,0 +1,10 @@
+Removal request to the Internet Archive (info@archive.org)
+Date: 25 December 2026
+
+I am Huanqi Yang, the owner of huanqiyang.site.
+I ask the Internet Archive to remove all captures of the sites below from the Wayback Machine and to exclude them from future archiving:
+
+https://huanqiyang.site/ and all pages under it
+https://autoembed.github.io/ and all pages under it
+
+Contact: huanqi.yang@my.cityu.edu.hk
